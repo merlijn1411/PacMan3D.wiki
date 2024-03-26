@@ -1,14 +1,34 @@
 ## Code Conventions naming:
 
-I use CamelCase for naming my Variables.
+a class is always a PascalCase.
 
-if the variable isn't called from another class or if you dnon't think you're gonna use it outside the class its automaticly a private var.
+```yaml
+
+public class PascalCase
+{
+////
+}
+
+``` 
+by methodes is it exactly the same and they are always verbs 
+```yaml
+
+private void PascalCase
+{
+////
+}
+
+``` 
+
+I uses CamelCase for naming my Variables.
+
+if the variable isn't called from another class or if you don't think you're gonna use it outside the class its automatically a private var. only public vars are written as a PascalCase
 ```yaml
 [serializefield] private string camelCase;
 
 private string _camelCase;
 
-public string CamelCase;
+public string PascalCase;
 ```
 -------
 ## Code Convention conditions:
@@ -27,7 +47,7 @@ else
 ```
 
 
-The reason why because its unneccesary to use brackets by one lined code statements and this is more readable.
+The reason why because its unnecessary to use brackets by one lined code statements and this is more readable.
 
 another expression is to use ? and : 
 
