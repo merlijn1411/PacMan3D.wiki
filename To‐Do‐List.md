@@ -3,7 +3,7 @@
 - [ ] Clean Up folder structure and Code Convention clean up
 
 ### Features:
-- [ ] Power ups Cherries 
+- [ ] Power up: Cherries 
 - [ ] Re-create map
 - [ ] Set Ghost rules 
 
