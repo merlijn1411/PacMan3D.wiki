@@ -6,6 +6,7 @@
 - [ ] Power up: Cherries 
 - [ ] Re-create map
 - [ ] Set Ghost rules 
+- [ ] State machine for ghosts
 
 ### Bugs to fix:
 - [ ] Fix Teleporter
