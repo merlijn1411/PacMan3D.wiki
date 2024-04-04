@@ -7,6 +7,8 @@
 - [ ] Re-create map
 - [ ] Set Ghost rules 
 - [ ] State machine for ghosts
+- [ ] particles vfx
+- [ ] Ghost animations
 
 ### Bugs to fix:
 - [ ] Fix Teleporter
