@@ -1,6 +1,6 @@
 # Welcome to the PacMan3D wiki!
 
-here can you find everything about the rules in the repository.
+here can you find everything about the rules of the repository.
 
 
 [Code Conventions](https://github.com/merlijn1411/PacMan3D/wiki/Code-Convention) | [Branch Rules](https://github.com/merlijn1411/PacMan3D/wiki/Branch-rules) | [To-Do-List](https://github.com/merlijn1411/PacMan3D/wiki/To%E2%80%90Do%E2%80%90List)
