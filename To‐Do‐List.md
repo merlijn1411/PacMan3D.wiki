@@ -9,6 +9,7 @@
 - [ ] State machine for ghosts
 - [ ] particles vfx
 - [ ] Ghost animations
+- [ ] a more cutie ghost 
 
 ### Bugs to fix:
 - [ ] Fix Teleporter
