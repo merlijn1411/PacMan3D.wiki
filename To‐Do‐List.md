@@ -7,9 +7,10 @@
 - [ ] Re-create map
 - [ ] Set Ghost rules 
 - [ ] State machine for ghosts
-- [ ] particles vfx
+- [ ] Particles VFX
 - [ ] Ghost animations
-- [ ] a more cutie ghost 
+- [ ] A more cutie ghost 
+- [ ] Script that places the amount of pellets in the maze I choose
 
 ### Bugs to fix:
 - [ ] Fix Teleporter
