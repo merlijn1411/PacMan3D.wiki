@@ -13,4 +13,4 @@
 - [ ] Script that places the amount of pellets in the maze I choose
 
 ### Bugs to fix:
-- [ ] Fix Teleporter
+- [x] Fix Teleporter
