@@ -1,5 +1,3 @@
-## Code Conventions naming:
-
 a class is always a PascalCase.
 
 ```yaml
@@ -49,7 +47,7 @@ else
 
 The reason why because its unnecessary to use brackets by one lined code statements and this is more readable.
 
-another expression is to use ? and : 
+another expression is to use [ternary](https://www.programiz.com/csharp-programming/ternary-operator) ? and : 
 
 Example:
 
