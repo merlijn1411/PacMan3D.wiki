@@ -6,7 +6,7 @@
 - [ ] Power up: Cherries 
 - [ ] Re-create map
 - [ ] Set Ghost rules 
-- [ ] State machine for ghosts
+- [x] State machine for ghosts
 - [ ] Particles VFX
 - [ ] Ghost animations
 - [ ] A more cutie ghost 
