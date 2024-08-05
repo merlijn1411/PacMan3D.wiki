@@ -12,7 +12,7 @@
 - [ ] A more cutie ghost 
 - [ ] Script that places the amount of pellets in the maze I choose
 - [ ] Change MiniMap Icons : Pacman, Ghost, Pellets.
-- [ ] Waypoint system
+- [x] Waypoint system
 
 
 ### Bugs to fix:
