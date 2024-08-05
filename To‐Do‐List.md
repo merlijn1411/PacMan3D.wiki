@@ -12,6 +12,8 @@
 - [ ] A more cutie ghost 
 - [ ] Script that places the amount of pellets in the maze I choose
 - [ ] Change MiniMap Icons : Pacman, Ghost, Pellets.
+- [ ] Waypoint system
+
 
 ### Bugs to fix:
 - [x] Fix Teleporter
