@@ -4,7 +4,7 @@
 > Even this is a solo project i use this workflow as practice for future team-projects.
 
 > [!NOTE]
-> I applied this workflow much later into the project so if you look at how i have used the branches, that was before i used them.
+> Because i made some mistakes in the past by changing files in the main branch. I squashed multiple commits until there are not more then two commits left.
 
 ### here can you find everything about the rules of the repository.
 
