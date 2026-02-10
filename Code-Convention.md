@@ -1,6 +1,6 @@
 a class is always a PascalCase.
 
-```yaml
+```c#
 
 public class PascalCase
 {
@@ -9,7 +9,7 @@ public class PascalCase
 
 ``` 
 by methodes is it exactly the same and they are always verbs 
-```yaml
+```C#
 
 private void PascalCase
 {
@@ -21,7 +21,7 @@ private void PascalCase
 I uses CamelCase for naming my Variables.
 
 if the variable isn't called from another class or if you don't think you're gonna use it outside the class its automatically a private var. only public vars are written as a PascalCase
-```yaml
+```C#
 [serializefield] private string camelCase;
 
 private string _camelCase;
@@ -35,7 +35,7 @@ By If-statements: if the lines in the statements is not more than one don't use 
 
 Example:
 
-```yaml
+```C#
 var result = true
 
 If(result)
@@ -51,7 +51,7 @@ another expression is to use [ternary](https://www.programiz.com/csharp-programm
 
 Example:
 
-```yaml
+```C#
 int x = 10;
 int y = 20;
 
